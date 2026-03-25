@@ -19,7 +19,7 @@
 			</picture>
 		</span>
 
-		carlos<br />SvelteKit app
+  	lorem lorem lorem lorem lorem lorem lorem<br />SvelteKit app
 	</h1>
 
 	<h2>
